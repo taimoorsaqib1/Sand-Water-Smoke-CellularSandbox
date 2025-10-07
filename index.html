@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sand, Water, Smoke — Cellular Sandbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Sand, Water, Smoke — Cellular Sandbox</h1>
+  <div id="controls">
+      <label>Material:
+        <select id="material">
+          <option value="sand">Sand</option>
+          <option value="water">Water</option>
+          <option value="oil">Oil</option>
+          <option value="fire">Fire</option>
+          <option value="wood">Wood</option>
+          <option value="glass">Glass</option>
+          <option value="lava">Lava</option>
+          <option value="steam">Steam</option>
+          <option value="acid">Acid</option>
+        </select>
+      </label>
+    <label>Brush:
+      <input id="brush" type="range" min="1" max="40" value="8" />
+    </label>
+    <button id="play">Pause</button>
+    <button id="clear">Clear</button>
+    <label>Resolution:
+      <select id="resolution">
+        <option value="2">High (2×)</option>
+        <option value="4" selected>Medium (4×)</option>
+        <option value="8">Low (8×)</option>
+      </select>
+    </label>
+    <label>Smoke:
+      <input id="smokeToggle" type="checkbox" checked />
+    </label>
+    <label>Speed:
+      <input id="speed" type="range" min="1" max="4" value="2" />
+    </label>
+  </div>
+
+  <div id="canvasWrap">
+    <canvas id="c"></canvas>
+  </div>
+
+  <p id="credits">Title for recording: “I Mixed Sand, Water & Fire… Chaos Ensued 🔥💧”</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
